@@ -2,7 +2,7 @@
 
 [![The simulator at today's settings, RM635M short of a 9% return](media/screenshot.jpg)](media/launch-video.mp4)
 
-[Watch the launch video](media/launch-video.mp4) (voice: elevenlabs.io). It shows an earlier design of the page. The model is the same.
+**[Open the live site](https://adamfaiqfakhri.github.io/malaysia-dc-simulator/)** · [Watch the launch video](media/launch-video.mp4) (voice: elevenlabs.io). It shows an earlier design of the page. The model is the same.
 
 Does a data centre in Peninsular Malaysia earn its target return over 15 years? Change the rent, power and policy settings and see. It joins the electricity bill, line by line, to a project finance model.
 
